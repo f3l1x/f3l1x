@@ -17,5 +17,53 @@
 /blog/2018/03/18/nette-framework-webpack-4 /blog/2018/nette-framework-webpack-4 301
 /blog/2018/03/18/nette- /blog/2018/nette-framework-webpack-4 301
 
+# Same dated URLs with a trailing slash (linked from devblogy.k47.cz)
+/blog/2015/05/06/minetro-kolekce-pluginu/ /blog/2015/minetro-kolekce-plugin 301
+/blog/2015/05/07/simple-blogger-blog-do-10-minut/ /blog/2015/simple-blogger-blog-do-10-minut 301
+/blog/2015/05/11/latte-evoluce-registrace-maker-a-helperu-filtru/ /blog/2015/latte-evoluce-registrace-maker-a-helper-filtr 301
+/blog/2015/05/29/total-commander-skvely-pomocnik/ /blog/2015/total-commander-skvl-pomocnk 301
+/blog/2015/07/25/nextras-orm-dumyslne-a-presto-jednoduche-orm/ /blog/2015/nextrasorm-dmysln-a-pesto-jednoduch-orm 301
+/blog/2015/09/28/phalcon-kratky-prehled/ /blog/2015/phalcon-krtk-pehled 301
+/blog/2015/10/05/nette-addons-2-0-nette-package/ /blog/2015/nette-addons-20-nette-packages-componette-10 301
+/blog/2015/10/13/markette-gopay-3-generace/ /blog/2015/markettegopay-3-generace 301
+/blog/2015/10/13/nette-jak-zapisovat-sluzby/ /blog/2015/nette-jak-zapisovat-sluby-extension-neon 301
+/blog/2015/10/17/nette-jak-zapisovat-sluzby/ /blog/2015/nette-jak-zapisovat-sluby-extension-neon 301
+/blog/2015/12/08/windows-10-autokorekce-a-odstraneni-aplikaci/ /blog/2015/windows-10-autokorekce-a-odstrann-aplikac 301
+/blog/2016/01/17/componette-jak-se-buduje-nette-portal/ /blog/2016/componette-jak-se-buduje-nette-portl 301
+/blog/2016/03/02/cachovani-v-nette-komponentach-a-latte-sablonach/ /blog/2016/cachovn-v-nette-komponentch-a-latte-ablonch 301
+/blog/2017/04/16/docker-800-dni-pote/ /blog/2017/docker-800-dn-pot 301
+/blog/2017/08/08/contributte-console-snadna-integrace-symfony-console-do-nette/ /blog/2017/contributteconsole-snadn-integrace-symfonyconsole-do-nette-frameworku 301
+/blog/2017/08/11/nette-forms-jak-vytvorit-pouzit-custom-input-ve-formularich/ /blog/2017/netteforms-jak-vytvoit-a-pout-custom-input-ve-formulch 301
+/blog/2017/11/12/contributte-killer-balicky-pro-nad-nette/ /blog/2017/contributte-killer-balicky-pronad-nette 301
+/blog/2018/01/10/nette-team-meetup-2017/ /blog/2018/nette-team-meetup-2017 301
+/blog/2018/01/12/nettehkpivo-2017/ /blog/2018/nettehkpivo-2017 301
+/blog/2018/01/14/tracy-integrace-do-nette/ /blog/2018/tracy-integrace-do-nette 301
+/blog/2018/02/05/ukazky-mapovani-nette-presenteru/ /blog/2018/ukzky-mapovn-nette-presenter 301
+/blog/2018/03/17/nette-framework-webpack-4/ /blog/2018/nette-framework-webpack-4 301
+/blog/2018/04/08/nette-utils-na-php72/ /blog/2018/nette-utils-na-php-72 301
+/blog/2018/07/21/nastaveni-osx-pro-komfortnejsi-vyvoj/ /blog/2018/nastaven-osx-pro-komfortnj-vvoj 301
+/blog/2018/08/24/nette-camp-2018/ /blog/2018/nette-camp-2018 301
+/blog/2018/10/10/nette-3-dependency-injection/ /blog/2018/nette-3-dependency-injection 301
+/blog/2018/10/19/nette-napovidani-nad-template-v-presenteru-nebo-controlu/ /blog/2018/nette-napovdn-nad-template-v-presenteru-nebo-controlu 301
+/blog/2018/12/31/nette-je-php-7-3-ready/ /blog/2018/nette-je-php-73-ready 301
+/blog/2019/01/07/chrome-fullsize-screenshot-bez-rozsireni/ /blog/2019/chrome-fullsize-screenshot-bez-rozen 301
+/blog/2019/01/10/online-sluzba-ipapi-co/ /blog/2019/online-sluba-ipapico 301
+/blog/2019/01/21/online-agregovana-dokumentace-pro-vyvojare/ /blog/2019/online-agregovan-dokumentace-pro-vvoje 301
+/blog/2019/01/22/brew-install-upgrade-a-cleanup/ /blog/2019/brew-install-upgrade-a-cleanup 301
+/blog/2019/02/26/vyvoj-s-lokalnim-php-a-db-i-adminerem-v-dockeru/ /blog/2019/vvoj-s-loklnm-php-a-db-i-adminerem-v-dockeru 301
+/blog/2019/02/27/zeit-now-migrace-dev-domeny-do-cloudu/ /blog/2019/zeit-now-migrace-dev-domny-do-cloudu 301
+/blog/2019/03/11/contributte-roadmap-2018/ /blog/2019/contributte-roadmap-2018 301
+/blog/2019/03/31/communitte-jak-se-zapojit-do-nette-komunity/ /blog/2019/communitte-jak-se-zapojit-do-nette-komunity 301
+/blog/2019/03/31/utility-komprese-obrazku-pomoci-imageoptim-a-kraken/ /blog/2019/utility-komprese-obrzk-pomoc-imageoptim-a-kraken 301
+/blog/2019/04/01/utility-komprese-obrazku-pomoci-imageoptim-a-kraken/ /blog/2019/utility-komprese-obrzk-pomoc-imageoptim-a-kraken 301
+/blog/2019/04/23/zeit-now-google-search-console/ /blog/2019/zeit-now-google-search-console 301
+/blog/2019/11/24/oficialni-web-organizace-contributte/ /blog/2019/oficiln-web-organizace-contributte 301
+/blog/2019/12/22/npm-aktualizace-zavislosti/ /blog/2019/npm-aktualizace-zvislost 301
+/blog/2020/07/01/jak-monitorovat-vuepress-pomoci-smartlook/ /blog/2020/jak-monitorovat-vuepress-pomoc-smartlook 301
+/blog/2020/08/15/github-sponsors-pro-felixe/ /blog/2020/github-sponsors-pro-felixe 301
+/blog/2018/05/30/contributte-killer-balicky-pro-nette-framework/ /blog/2017/contributte-killer-balicky-pronad-nette 301
+/blog/2019/01/100/online-sluzba-ipapi-co/ /blog/2019/online-sluba-ipapico 301
+/blog/2018/03/18/nette-framework-webpack-4/ /blog/2018/nette-framework-webpack-4 301
+
 # Old resume URL
 /resume /about 301
